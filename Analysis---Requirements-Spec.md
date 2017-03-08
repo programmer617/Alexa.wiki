@@ -19,5 +19,5 @@ Need:
 
    c.Confirm payment  
 
-2.	Robustness of the voice interface
-3.	Stretch features of your choice in the skill.
+Robustness of the voice interface
+Stretch features of your choice in the skill.
