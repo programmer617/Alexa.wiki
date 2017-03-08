@@ -9,6 +9,9 @@ End of week
     This will be used to develop the lambda function that calls out PACE  
 2. Access to Steve's Git hub repository (programmer617/Alexa) - https://github.com/programmer617/Alexa/invitations  
 3.Access to https://developer.amazon.com. This again uses the same id/password and this time you don’t need your credit card.  
+4.Recommend going through a tutorial on creating an Alexa skill prior to meeting up on Saturday
+https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/content/fact-skill-1
+
 
 
 
