@@ -11,14 +11,13 @@ Hints :+1:
 
 Need:
 
- Alexa skill must do the following tasks at a minimum  
+ 1. Alexa skill must do the following tasks at a minimum  
 
-   1.Account Balance  
+   a.Account Balance  
 
-   2.Make a payment  
+   b.Make a payment  
 
-   3.Confirm payment  
-
+   c.Confirm payment  
 
 2.	Robustness of the voice interface
 3.	Stretch features of your choice in the skill.
